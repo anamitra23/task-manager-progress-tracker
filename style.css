@@ -1,0 +1,258 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  /* Header */
+  header {
+    background: #4cafef;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  header h1 {
+    font-size: 2rem;
+  }
+  
+  /* Main content */
+  main {
+    flex: 1;
+    max-width: 800px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+  }
+  
+  /* Task input section */
+  .task-input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .task-input input[type="text"],
+  .task-input input[type="date"],
+  .task-input select {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+  }
+  
+  .task-input button {
+    padding: 0.6rem 1rem;
+    background: #4cafef;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .task-input button:hover {
+    background: #379ed7;
+  }
+  
+  /* Filters */
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .filter-btn {
+    padding: 0.5rem 0.8rem;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .filter-btn.active,
+  .filter-btn:hover {
+    background: #4cafef;
+    color: white;
+  }
+  
+  #searchInput {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  /* Task list */
+  .task-list-container {
+    margin-bottom: 1.5rem;
+  }
+  
+  #taskList {
+    list-style: none;
+  }
+  
+  .task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 0.8rem;
+    margin-bottom: 0.5rem;
+    border-radius: 5px;
+    border-left: 5px solid transparent;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  .task-item.low {
+    border-left-color: #81c784;
+  }
+  
+  .task-item.medium {
+    border-left-color: #ffb74d;
+  }
+  
+  .task-item.high {
+    border-left-color: #e57373;
+  }
+  
+  .task-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 1rem;
+  }
+  
+  .task-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .task-actions button {
+    background: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.3rem 0.6rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .task-actions button:hover {
+    background: #c62828;
+  }
+  
+  .progress-container {
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 5px;
+    margin-top: 0.5rem;
+    overflow: hidden;
+  }
+  
+  .progress-fill {
+    height: 100%;
+    background: #4cafef;
+    width: 0%;
+    transition: width 0.3s ease;
+  }
+  
+  .task-checkbox {
+    margin-right: 0.8rem;
+  }
+  
+  /* Overall progress */
+  .overall-progress {
+    margin-bottom: 1.5rem;
+  }
+  
+  .progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 0.5rem 0;
+  }
+  
+  #overallProgressFill {
+    height: 100%;
+    background: #4cafef;
+    width: 0%;
+    transition: width 0.3s ease;
+  }
+  
+  #overallProgressText {
+    font-weight: bold;
+  }
+  
+  /* Actions section */
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .actions button,
+  .actions input[type="file"] {
+    padding: 0.5rem 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #4cafef;
+    color: white;
+    transition: background 0.3s ease;
+  }
+  
+  .actions button:hover {
+    background: #379ed7;
+  }
+  
+  #importInput {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    background: #4cafef;
+    color: white;
+    padding: 0.5rem 0;
+    margin-top: auto;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 600px) {
+    .task-input {
+      flex-direction: column;
+    }
+  
+    .filters {
+      flex-direction: column;
+    }
+  
+    .task-actions {
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+  }
+  

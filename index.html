@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager with Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Task Manager</h1>
+  </header>
+
+  <main>
+    <section class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter a new task">
+      <input type="date" id="dueDateInput">
+      <select id="prioritySelect">
+        <option value="low">Low Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="high">High Priority</option>
+      </select>
+      <button id="addTaskBtn">Add Task</button>
+    </section>
+
+    <section class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <button class="filter-btn" data-filter="high">High Priority</button>
+      <button class="filter-btn" data-filter="due-today">Due Today</button>
+      <input type="text" id="searchInput" placeholder="Search tasks...">
+    </section>
+
+    <section class="task-list-container">
+      <ul id="taskList"></ul>
+    </section>
+
+    <section class="overall-progress">
+      <h3>Overall Progress</h3>
+      <div class="progress-bar">
+        <div id="overallProgressFill" class="progress-fill"></div>
+      </div>
+      <span id="overallProgressText">0%</span>
+    </section>
+
+    <section class="actions">
+      <button id="clearCompletedBtn">Clear Completed Tasks</button>
+      <button id="exportBtn">Export Tasks</button>
+      <input type="file" id="importInput" accept=".json">
+      <button id="importBtn">Import Tasks</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Task Manager App</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
